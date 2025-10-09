@@ -1,6 +1,9 @@
+<script setup lang="ts">
+const { data }= await useFetch('/api/someEnv')
+</script>
+
 <template>
   <div>
-    <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+    NUXT_SOME_ENV: {{ data }}
   </div>
 </template>
